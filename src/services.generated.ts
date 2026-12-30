@@ -586,9 +586,9 @@ export interface RedditSubredditPostsOptions {
 
 /** Options accepted by `tiktok/profile.videos`. */
 export interface TiktokProfileVideosOptions {
-  /** Only videos published on/after this UTC date. Format: YYYY-MM-DD. */
+  /** Only videos published on/after this UTC date. Format: YYYY-MM-DD. Only honoured by: brightdata/tiktok. */
   postedAfter?: string;
-  /** Only videos published before this UTC date. Format: YYYY-MM-DD. */
+  /** Only videos published before this UTC date. Format: YYYY-MM-DD. Only honoured by: brightdata/tiktok. */
   postedBefore?: string;
 }
 
